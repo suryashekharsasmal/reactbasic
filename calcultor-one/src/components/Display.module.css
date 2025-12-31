@@ -1,0 +1,16 @@
+/* .display{
+    margin: 10px;
+    width: 175px;
+    font-size: 25px;
+
+}; */
+.display {
+  align-self: center;
+  width: 100%;
+  margin-bottom: 15px;
+  font-size: 32px;
+  padding: 10px;
+  border-radius: 4px;
+  border: 2px solid #ccc;
+  background-color: #fff;
+}

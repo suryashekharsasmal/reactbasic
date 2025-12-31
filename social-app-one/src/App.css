@@ -1,0 +1,130 @@
+/* 
+
+.app-container {
+  display: flex;
+}
+
+.content {
+  width: 100%;
+}
+
+.sidebar {
+  min-height: 800px;
+}
+
+.post-card {
+  margin: 20px 50px;
+  width: 18rem;
+}
+.hastag {
+    margin-left: 5px;
+}
+.create-post{
+
+} */
+
+/* ========== Layout ========== */
+.app-container {
+  display: flex;
+  min-height: 100vh;
+  background-color: #f8f9fa;
+}
+
+.sidebar {
+  width: 280px;
+  background-color: #ffffff;
+  border-right: 1px solid #dee2e6;
+  min-height: 100vh;
+  padding: 20px;
+  position: sticky;
+  top: 0;
+}
+
+.content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background-color: #f8f9fa;
+}
+
+/* ========== Post Card ========== */
+.post-card {
+  margin: 20px auto;
+  width: 22rem;
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  background-color: #fff;
+  position: relative;
+}
+
+.post-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+.post-card img {
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+  height: 180px;
+  object-fit: cover;
+}
+
+.card-body {
+  padding: 15px 20px;
+}
+
+.card-title {
+  font-weight: 600;
+  color: #212529;
+  margin-bottom: 10px;
+}
+
+.card-text {
+  color: #555;
+  font-size: 0.95rem;
+}
+
+/* ========== Delete Button ========== */
+.badge.bg-danger {
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.badge.bg-danger:hover {
+  background-color: #c82333;
+}
+
+/* ========== Hashtags ========== */
+.badge.text-bg-primary {
+  background-color: #0d6efd;
+  margin-right: 6px;
+  margin-bottom: 5px;
+  font-size: 0.8rem;
+}
+
+.hastag {
+  margin-left: 5px;
+}
+
+/* ========== Create Post Form ========== */
+.create-post {
+  max-width: 600px;
+  margin: 30px auto;
+  background-color: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.create-post input,
+.create-post textarea {
+  border-radius: 8px;
+  border: 1px solid #ced4da;
+}
+
+.create-post button {
+  border-radius: 8px;
+  padding: 10px 20px;
+}
